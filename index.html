@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barakah Verse | প্রিমিয়াম উইন্টার শাল কালেকশন</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #0e0e11;
+      --bg-card: #17171c;
+      --gold: #d4af37;
+      --gold-soft: #f1d98b;
+      --text-main: #f5f5f7;
+      --text-muted: #b5b5c0;
+      --accent: #e63946;
+      --border: rgba(212, 175, 55, 0.22);
+      --success: #16a34a;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Hind Siliguri', sans-serif;
+      background: var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.65;
+    }
+
+    .topbar {
+      background: linear-gradient(90deg, #1b1608, #2c220a, #1b1608);
+      color: var(--gold-soft);
+      text-align: center;
+      padding: 10px 14px;
+      font-size: 0.95rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(12px);
+      background: rgba(14, 14, 17, 0.88);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      max-width: 1140px;
+      margin: auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--gold);
+      font-family: 'Playfair Display', serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+    }
+
+    .brand-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1.5px solid var(--gold);
+      display: grid;
+      place-items: center;
+      font-size: 0.95rem;
+      color: var(--gold-soft);
+      background: #1c180d;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(135deg, var(--gold), #b68d1e);
+      color: #111;
+      font-weight: 700;
+      text-decoration: none;
+      border: none;
+      border-radius: 10px;
+      padding: 12px 22px;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(212, 175, 55, 0.25);
+    }
+
+    .hero {
+      max-width: 1140px;
+      margin: auto;
+      padding: 56px 20px 44px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(212, 175, 55, 0.14);
+      border: 1px solid var(--border);
+      color: var(--gold-soft);
+      font-size: 0.9rem;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 3.1rem);
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+    h1 span { color: var(--gold); }
+
+    .hero p { color: var(--text-muted); font-size: 1.08rem; margin-bottom: 22px; }
+
+    .price-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .offer-price { font-size: 2rem; font-weight: 700; color: var(--gold-soft); }
+    .old-price { text-decoration: line-through; color: #8c8c9a; font-size: 1.15rem; }
+    .tag-save {
+      background: rgba(230, 57, 70, 0.18);
+      color: #ff8a93;
+      border: 1px solid rgba(230, 57, 70, 0.4);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .hero-trust {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 22px;
+    }
+    .trust-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+    .trust-card strong { display: block; color: var(--text-main); font-size: 1rem; }
+
+    .hero-collage {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    .hero-collage img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+    }
+    .hero-collage img.wide { grid-column: span 2; height: 210px; }
+
+    section {
+      max-width: 1140px;
+      margin: auto;
+      padding: 44px 20px;
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .section-head h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); color: var(--gold-soft); }
+    .section-head p { color: var(--text-muted); margin-top: 6px; }
+
+    .grid-5 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
+    }
+
+    .product-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--gold);
+    }
+    .product-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      background: #222;
+    }
+    .product-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 8px;
+    }
+    .code-badge {
+      align-self: flex-start;
+      background: rgba(212, 175, 55, 0.16);
+      color: var(--gold-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .product-title { font-size: 1.08rem; font-weight: 700; }
+    .product-desc { font-size: 0.9rem; color: var(--text-muted); flex: 1; }
+    .select-btn {
+      margin-top: 6px;
+      width: 100%;
+      padding: 10px;
+      border-radius: 9px;
+      border: 1px solid var(--gold);
+      background: transparent;
+      color: var(--gold-soft);
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .select-btn:hover, .select-btn.active {
+      background: var(--gold);
+      color: #111;
+    }
+
+    .order-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+
+    label { display: block; font-size: 0.95rem; margin-bottom: 6px; color: var(--gold-soft); }
+    input, select, textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(255,255,255,0.14);
+      background: #101014;
+      color: var(--text-main);
+      font-family: inherit;
+      margin-bottom: 14px;
+    }
+
+    .summary-box {
+      background: #111116;
+      border: 1px dashed var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      color: var(--text-muted);
+    }
+    .summary-total {
+      display: flex;
+      justify-content: space-between;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--gold-soft);
+      border-top: 1px solid rgba(255,255,255,0.12);
+      padding-top: 12px;
+      margin-top: 10px;
+    }
+
+    .delivery-note {
+      margin-top: 14px;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .alt-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .btn-secondary {
+      flex: 1;
+      text-align: center;
+      text-decoration: none;
+      padding: 11px 14px;
+      border-radius: 10px;
+      font-weight: 700;
+      border: 1px solid rgba(255,255,255,0.2);
+      color: var(--text-main);
+      background: #1d1d24;
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px 16px;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 860px) {
+      .hero, .order-box { grid-template-columns: 1fr; }
+      .hero-trust { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    ✨ শীতের বিশেষ অফার: মাত্র ৬৫০ টাকা (রেগুলার ১২৫০ টাকা) | সারা বাংলাদেশে ক্যাশ অন ডেলিভারি ✨
+  </div>
+
+  <header>
+    <nav class="nav">
+      <a href="#" class="brand">
+        <span class="brand-badge">BV</span>
+        <span>Barakah Verse</span>
+      </a>
+      <a href="#order" class="btn-primary">এখনই অর্ডার করুন</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <span class="pill">🌙 মানসম্মত পণ্যের বিশ্বস্ত ঠিকানা</span>
+      <h1>শীতের আরাম ও আভিজাত্যে <span>প্রিমিয়াম শাল কালেকশন</span></h1>
+      <p>
+        নিখুঁত বুনন, সফট ফিনিশ এবং এলিগ্যান্ট লুকের ৫টি সিগনেচার ডিজাইন। নিজের জন্য হোক বা প্রিয়জনকে গিফট—প্রতিটি শালই আলাদা।
+      </p>
+      <div class="price-box">
+        <span class="offer-price">৳ <span id="unitPriceDisplay">650</span></span>
+        <span class="old-price">৳ 1250</span>
+        <span class="tag-save">৬০০ টাকা সাশ্রয়</span>
+      </div>
+      <a href="#collection" class="btn-primary">৫টি শাল দেখুন ও বেছে নিন</a>
+
+      <div class="hero-trust">
+        <div class="trust-card"><strong>১০০% কোয়ালিটি চেক</strong>ডেলিভারির আগে মান যাচাই</div>
+        <div class="trust-card"><strong>ক্যাশ অন ডেলিভারি</strong>হাতে পেয়ে টাকা দিন</div>
+        <div class="trust-card"><strong>দ্রুত ডেলিভারি</strong>ঢাকা ২/৩ দিন, বাইরে ২/৫ দিন</div>
+      </div>
+    </div>
+
+    <div class="hero-collage">
+      <img src="images/code-101.jpg" alt="Shawl Code 101" />
+      <img src="images/code-102.jpg" alt="Shawl Code 102" />
+      <img src="images/code-201.jpg" alt="Shawl Code 201" class="wide" />
+    </div>
+  </section>
+
+  <section id="collection">
+    <div class="section-head">
+      <h2>আমাদের ৫টি সিগনেচার শাল</h2>
+      <p>যেকোনো শালের ওপর ক্লিক করে নিচের অর্ডার ফর্মে কোড সিলেক্ট করুন</p>
+    </div>
+
+    <div class="grid-5">
+      <article class="product-card">
+        <img src="images/code-101.jpg" alt="Code 101" />
+        <div class="product-body">
+          <span class="code-badge">Code : 101</span>
+          <div class="product-title">ক্লাসিক ব্ল্যাক-হোয়াইট শাল</div>
+          <p class="product-desc">ফ্রিন্জ টাসেলসহ দৃষ্টিনন্দন জিওমেট্রিক প্যাটার্ন।</p>
+          <button class="select-btn" onclick="selectCode('Code : 101', this)">সিলেক্ট করুন</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <img src="images/code-102.jpg" alt="Code 102" />
+        <div class="product-body">
+          <span class="code-badge">Code : 102</span>
+          <div class="product-title">রয়্যাল মেরুন শাল</div>
+          <p class="product-desc">ট্র্যাডিশনাল মোটিফ ও প্রিমিয়াম লুকের সমন্বয়।</p>
+          <button class="select-btn" onclick="selectCode('Code : 102', this)">সিলেক্ট করুন</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <img src="images/code-104.jpg" alt="Code 104" />
+        <div class="product-body">
+          <span class="code-badge">Code : 104</span>
+          <div class="product-title">ডার্ক মিন্ট-ব্ল্যাক শাল</div>
+          <p class="product-desc">ইউনিক কালার কম্বিনেশন ও আরামদায়ক বুনন।</p>
+          <button class="select-btn" onclick="selectCode('Code : 104', this)">সিলেক্ট করুন</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <img src="images/code-201.jpg" alt="Code 201" />
+        <div class="product-body">
+          <span class="code-badge">Code : 201</span>
+          <div class="product-title">অলিভ গ্রে স্ট্রাইপ শাল</div>
+          <p class="product-desc">মিনিমাল ও মার্জিত লুক—সব বয়সের জন্য মানানসই।</p>
+          <button class="select-btn" onclick="selectCode('Code : 201', this)">সিলেক্ট করুন</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <img src="images/code-204.jpg" alt="Code 204" />
+        <div class="product-body">
+          <span class="code-badge">Code : 204</span>
+          <div class="product-title">আইভরি গোল্ড বর্ডার শাল</div>
+          <p class="product-desc">সফট টাসেল ও এলিগ্যান্ট গোল্ডেন স্ট্রাইপ ডিজাইন।</p>
+          <button class="select-btn" onclick="selectCode('Code : 204', this)">সিলেক্ট করুন</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="order">
+    <div class="section-head">
+      <h2>দ্রুত অর্ডার কনফার্ম করুন</h2>
+      <p>নিচের তথ্য পূরণ করলে WhatsApp-এ অর্ডার মেসেজ রেডি হয়ে যাবে</p>
+    </div>
+
+    <div class="order-box">
+      <form id="orderForm" onsubmit="submitOrder(event)">
+        <label for="customerName">আপনার নাম *</label>
+        <input id="customerName" type="text" required placeholder="যেমন: তানভীর আহমেদ" />
+
+        <label for="customerPhone">মোবাইল নম্বর *</label>
+        <input id="customerPhone" type="tel" required placeholder="01XXXXXXXXX" />
+
+        <label for="shawlCode">শালের কোড *</label>
+        <select id="shawlCode" onchange="updateSummary()">
+          <option value="Code : 101">Code : 101</option>
+          <option value="Code : 102">Code : 102</option>
+          <option value="Code : 104">Code : 104</option>
+          <option value="Code : 201">Code : 201</option>
+          <option value="Code : 204">Code : 204</option>
+        </select>
+
+        <label for="qty">পরিমাণ (পিস)</label>
+        <select id="qty" onchange="updateSummary()">
+          <option value="1">1 পিস</option>
+          <option value="2">2 পিস</option>
+          <option value="3">3 পিস</option>
+        </select>
+
+        <label for="deliveryZone">ডেলিভারি এরিয়া</label>
+        <select id="deliveryZone" onchange="updateSummary()">
+          <option value="dhaka">ঢাকার ভিতরে (৭০ টাকা)</option>
+          <option value="sub">সাবএরিয়া (১০০ টাকা)</option>
+          <option value="outside">ঢাকার বাহিরে (১৩০ টাকা)</option>
+        </select>
+
+        <label for="address">সম্পূর্ণ ঠিকানা *</label>
+        <textarea id="address" rows="3" required placeholder="বাড়ি/রোড, থানা, জেলা"></textarea>
+
+        <button type="submit" class="btn-primary" style="width:100%;">WhatsApp-এ অর্ডার পাঠান</button>
+      </form>
+
+      <div class="summary-box">
+        <h3 style="color:var(--gold-soft); margin-bottom:14px;">অর্ডার সামারি</h3>
+        <div class="summary-row"><span>সিলেক্টেড শাল</span><strong id="sumCode">Code : 101</strong></div>
+        <div class="summary-row"><span>পরিমাণ</span><strong id="sumQty">1 পিস</strong></div>
+        <div class="summary-row"><span>অফার মূল্য (প্রতি পিস)</span><strong>৳ 650</strong></div>
+        <div class="summary-row"><span>ডেলিভারি চার্জ</span><strong id="sumDelivery">৳ 70</strong></div>
+        <div class="summary-total"><span>সর্বমোট</span><span id="sumTotal">৳ 720</span></div>
+
+        <p class="delivery-note">
+          🚚 প্রোডাক্ট অর্ডারের পর থেকে ঢাকায় ২/৩ দিনের ভিতরে এবং ঢাকার বাইরে ২/৫ দিনের ভিতরে হাতে পাবেন ইনশাআল্লাহ।
+        </p>
+
+        <div class="alt-actions">
+          <a class="btn-secondary" href="https://wa.me/8801909303664" target="_blank">WhatsApp সাপোর্ট</a>
+          <a class="btn-secondary" href="https://m.me/barakahversebd" target="_blank">Messenger</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    ©️ <span id="year"></span> Barakah Verse • Facebook: @barakahversebd • Phone/WhatsApp: +880 1909-303664
+  </footer>
+
+  <script>
+    const UNIT_PRICE = 650;
+    const CHARGES = { dhaka: 70, sub: 100, outside: 130 };
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function selectCode(code, btn) {
+      document.getElementById('shawlCode').value = code;
+      document.querySelectorAll('.select-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      updateSummary();
+      document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function updateSummary() {
+      const code = document.getElementById('shawlCode').value;
+      const qty = Number(document.getElementById('qty').value);
+      const zone = document.getElementById('deliveryZone').value;
+      const charge = CHARGES[zone] || 0;
+      const total = UNIT_PRICE * qty + charge;
+
+      document.getElementById('sumCode').textContent = code;
+      document.getElementById('sumQty').textContent = qty + ' পিস';
+      document.getElementById('sumDelivery').textContent = '৳ ' + charge;
+      document.getElementById('sumTotal').textContent = '৳ ' + total;
+    }
+
+    function submitOrder(e) {
+      e.preventDefault();
+      const name = document.getElementById('customerName').value.trim();
+      const phone = document.getElementById('customerPhone').value.trim();
+      const code = document.getElementById('shawlCode').value;
+      const qty = Number(document.getElementById('qty').value);
+      const zone = document.getElementById('deliveryZone').value;
+      const zoneText = document.getElementById('deliveryZone').selectedOptions[0].text;
+      const address = document.getElementById('address').value.trim();
+      const charge = CHARGES[zone] || 0;
+      const total = UNIT_PRICE * qty + charge;
+
+      const msg =
+        `আসসালামু আলাইকুম Barakah Verse, আমি একটি অর্ডার করতে চাই:%0A` +
+        `• নাম: ${encodeURIComponent(name)}%0A` +
+        `• ফোন: ${encodeURIComponent(phone)}%0A` +
+        `• শাল কোড: ${encodeURIComponent(code)}%0A` +
+        `• পরিমাণ: ${encodeURIComponent(qty)} পিস%0A` +
+        `• অফার মূল্য: ৳${UNIT_PRICE} (রেগুলার ৳1250)%0A` +
+        `• ডেলিভারি: ${encodeURIComponent(zoneText)}%0A` +
+        `• মোট বিল: ৳${total}%0A` +
+        `• ঠিকানা: ${encodeURIComponent(address)}`;
+
+      window.open(`https://wa.me/8801909303664?text=${msg}`, '_blank');
+    }
+
+    updateSummary();
+  </script>
+</body>
+</html>
