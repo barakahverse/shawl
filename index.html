@@ -3,76 +3,59 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>বারাকাহ ফার্স | প্রিমিয়াম উইন্টার শাল কালেকশন</title>
+  <title>Barakah Verse | প্রিমিয়াম উইন্টার শাল কালেকশন</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #07080d;
-      --surface: rgba(20, 23, 34, 0.78);
-      --surface-solid: #141722;
-      --gold: #dfb84c;
-      --gold-soft: #fae49c;
-      --text: #f7f8fc;
-      --muted: #b6bccd;
-      --border: rgba(223, 184, 76, 0.28);
-      --danger: #ef4444;
-      --success: #22c55e;
+      --bg: #f6f5f2;
+      --surface: #ffffff;
+      --ink: #16181d;
+      --muted: #5c616d;
+      --accent: #0f4c3a;        /* Deep Emerald */
+      --accent-dark: #0a3629;
+      --accent-soft: #e6f0ec;
+      --line: #e4e1d9;
+      --danger: #b91c1c;
+      --radius: 20px;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       font-family: 'Hind Siliguri', sans-serif;
-      background:
-        radial-gradient(circle at 18% 12%, rgba(223, 184, 76, 0.18), transparent 36%),
-        radial-gradient(circle at 85% 24%, rgba(99, 102, 241, 0.14), transparent 38%),
-        var(--bg);
-      color: var(--text);
-      line-height: 1.65;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.72;
       overflow-x: hidden;
     }
 
-    /* Animated 3D Ambient Orbs */
-    .orb {
-      position: fixed;
-      border-radius: 50%;
-      filter: blur(80px);
-      pointer-events: none;
-      z-index: -1;
-      animation: floatOrb 10s ease-in-out infinite alternate;
-    }
-    .orb-1 { width: 340px; height: 340px; background: rgba(223, 184, 76, 0.16); top: -80px; left: -90px; }
-    .orb-2 { width: 380px; height: 380px; background: rgba(168, 85, 247, 0.12); bottom: -110px; right: -90px; animation-delay: 2s; }
-
-    @keyframes floatOrb {
-      from { transform: translate3d(0, 0, 0) scale(1); }
-      to { transform: translate3d(28px, -24px, 0) scale(1.08); }
-    }
-
+    /* Top Announcement */
     .topbar {
-      background: linear-gradient(90deg, #161106, #32250b, #161106);
-      color: var(--gold-soft);
+      background: var(--accent);
+      color: #f4f7f5;
       text-align: center;
       padding: 10px 16px;
-      font-size: 0.95rem;
-      border-bottom: 1px solid var(--border);
+      font-size: 0.94rem;
+      font-weight: 500;
+      letter-spacing: 0.2px;
     }
 
+    /* Clean Sticky Header */
     header {
       position: sticky;
       top: 0;
       z-index: 60;
-      backdrop-filter: blur(16px);
-      background: rgba(7, 8, 13, 0.82);
-      border-bottom: 1px solid var(--border);
+      background: rgba(246, 245, 242, 0.88);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
     }
 
     .nav {
       max-width: 1180px;
       margin: auto;
-      padding: 12px 20px;
+      padding: 14px 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -82,265 +65,349 @@
     .brand {
       display: flex;
       align-items: center;
-      gap: 11px;
+      gap: 12px;
       text-decoration: none;
-      color: var(--gold-soft);
-      font-family: 'Playfair Display', serif;
-      font-size: 1.3rem;
+      color: var(--ink);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.65rem;
       font-weight: 700;
+      letter-spacing: 0.4px;
     }
     .brand img {
       width: 44px;
       height: 44px;
       border-radius: 50%;
       object-fit: cover;
-      border: 1.5px solid var(--gold);
+      border: 1.5px solid var(--accent);
+      background: #fff;
     }
 
     .nav-actions { display: flex; align-items: center; gap: 10px; }
 
-    .btn-gold {
+    .btn-primary {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 12px 22px;
-      border-radius: 12px;
+      padding: 12px 24px;
+      border-radius: 999px;
       border: none;
       cursor: pointer;
       text-decoration: none;
-      font-weight: 700;
-      font-size: 1rem;
-      color: #101116;
-      background: linear-gradient(135deg, var(--gold-soft), var(--gold) 55%, #b5881c);
-      box-shadow: 0 12px 28px rgba(223, 184, 76, 0.25);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      font-weight: 600;
+      font-size: 0.98rem;
+      color: #fff;
+      background: var(--accent);
+      box-shadow: 0 10px 24px rgba(15, 76, 58, 0.18);
+      transition: transform 0.22s ease, background 0.22s ease, box-shadow 0.22s ease;
     }
-    .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 16px 36px rgba(223, 184, 76, 0.36); }
+    .btn-primary:hover {
+      background: var(--accent-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px rgba(15, 76, 58, 0.25);
+    }
 
     .cart-btn {
-      position: relative;
-      padding: 11px 16px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
       background: var(--surface);
-      color: var(--gold-soft);
-      font-weight: 700;
+      color: var(--ink);
+      font-weight: 600;
       cursor: pointer;
+      transition: border-color 0.2s ease;
     }
+    .cart-btn:hover { border-color: var(--accent); }
     .cart-count {
-      background: var(--gold);
-      color: #111;
+      background: var(--accent);
+      color: #fff;
       border-radius: 999px;
       padding: 1px 8px;
       margin-left: 6px;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
     }
 
-    /* Hero (No 3-product collage) */
+    /* Editorial Hero */
     .hero {
-      max-width: 1020px;
+      max-width: 1040px;
       margin: auto;
-      padding: 68px 20px 44px;
+      padding: 64px 20px 44px;
       text-align: center;
-      perspective: 1100px;
     }
 
-    .hero-box {
-      background: linear-gradient(160deg, rgba(28, 32, 48, 0.85), rgba(14, 17, 26, 0.92));
-      border: 1px solid var(--border);
-      border-radius: 28px;
-      padding: 46px 28px;
-      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255,255,255,0.08);
-      transform-style: preserve-3d;
-      transition: transform 0.25s ease;
-    }
-
-    .badge {
+    .eyebrow {
       display: inline-block;
       padding: 6px 16px;
       border-radius: 999px;
-      background: rgba(223, 184, 76, 0.14);
-      border: 1px solid var(--border);
-      color: var(--gold-soft);
-      font-size: 0.92rem;
-      margin-bottom: 16px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 18px;
     }
 
     h1 {
-      font-size: clamp(2.1rem, 4.8vw, 3.4rem);
-      line-height: 1.18;
-      margin-bottom: 16px;
-      transform: translateZ(26px);
+      font-size: clamp(2rem, 4.4vw, 3.35rem);
+      line-height: 1.2;
+      color: var(--ink);
+      margin-bottom: 18px;
+      font-weight: 700;
     }
-    h1 span {
-      background: linear-gradient(135deg, var(--gold-soft), var(--gold));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
+    h1 span { color: var(--accent); }
 
-    .hero p {
-      max-width: 68ch;
-      margin: 0 auto 24px;
+    .hero-desc {
+      max-width: 72ch;
+      margin: 0 auto 28px;
       color: var(--muted);
-      font-size: 1.1rem;
+      font-size: 1.08rem;
     }
 
-    .price-row {
+    .price-strip {
       display: inline-flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: center;
       gap: 14px;
-      padding: 14px 24px;
-      border-radius: 16px;
-      background: rgba(223, 184, 76, 0.11);
-      border: 1px solid var(--border);
-      margin-bottom: 26px;
+      padding: 14px 26px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 26px rgba(22, 24, 29, 0.05);
+      margin-bottom: 28px;
     }
-    .now { font-size: 2.1rem; font-weight: 700; color: var(--gold-soft); }
-    .was { text-decoration: line-through; color: #8c93a8; font-size: 1.15rem; }
-    .save { background: rgba(239, 68, 68, 0.18); color: #fca5a5; padding: 4px 12px; border-radius: 999px; font-weight: 700; font-size: 0.88rem; }
+    .now-price { font-size: 1.95rem; font-weight: 700; color: var(--accent); }
+    .old-price { text-decoration: line-through; color: #8c919b; font-size: 1.12rem; }
+    .save-badge {
+      background: #fee2e2;
+      color: var(--danger);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
 
-    section { max-width: 1180px; margin: auto; padding: 42px 20px; }
-    .sec-head { text-align: center; margin-bottom: 28px; }
-    .sec-head h2 { font-size: clamp(1.65rem, 3.2vw, 2.35rem); color: var(--gold-soft); }
-    .sec-head p { color: var(--muted); margin-top: 6px; }
+    /* Sections & Scroll Reveal */
+    section { max-width: 1180px; margin: auto; padding: 48px 20px; }
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
 
-    /* Quality Section */
+    .sec-head { text-align: center; margin-bottom: 34px; }
+    .sec-head h2 {
+      font-size: clamp(1.65rem, 3vw, 2.3rem);
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+    .sec-head p { color: var(--muted); max-width: 64ch; margin: auto; }
+
+    /* Detailed Quality Grid */
     .quality-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
       gap: 18px;
     }
     .q-card {
       background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 24px;
-      backdrop-filter: blur(12px);
-      transform-style: preserve-3d;
-      transition: transform 0.25s ease, border-color 0.25s ease;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 26px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
     }
-    .q-card:hover { border-color: var(--gold-soft); }
-    .q-card h3 { color: var(--gold-soft); font-size: 1.2rem; margin-bottom: 8px; }
-    .q-card p { color: var(--muted); font-size: 0.96rem; }
+    .q-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+      box-shadow: 0 18px 36px rgba(15, 76, 58, 0.08);
+    }
+    .q-num {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .q-card h3 { font-size: 1.15rem; margin-bottom: 8px; color: var(--ink); }
+    .q-card p { color: var(--muted); font-size: 0.95rem; }
 
-    /* 5 Shawls Grid */
+    /* Product Grid (Code Only) */
     .grid-5 {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
       gap: 20px;
     }
     .p-card {
-      background: linear-gradient(180deg, rgba(28, 32, 48, 0.92), rgba(14, 17, 26, 0.96));
-      border: 1px solid rgba(255,255,255,0.1);
-      border-radius: 22px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
       overflow: hidden;
       display: flex;
       flex-direction: column;
-      transform-style: preserve-3d;
-      transition: transform 0.22s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+      transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
     }
     .p-card:hover {
-      border-color: var(--gold);
-      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.45);
+      transform: translateY(-6px);
+      border-color: var(--accent);
+      box-shadow: 0 22px 44px rgba(22, 24, 29, 0.1);
     }
-    .p-card img { width: 100%; height: 265px; object-fit: cover; display: block; cursor: pointer; }
-    .p-body { padding: 16px; display: flex; flex-direction: column; flex: 1; gap: 8px; }
-    .p-meta { display: flex; justify-content: space-between; align-items: center; }
-    .code { background: rgba(223, 184, 76, 0.16); color: var(--gold-soft); padding: 3px 10px; border-radius: 999px; font-size: 0.84rem; font-weight: 700; }
-    .price { color: var(--gold-soft); font-weight: 700; }
-    .p-body h3 { font-size: 1.08rem; }
-    .p-body p { color: var(--muted); font-size: 0.9rem; flex: 1; }
+    .p-img-wrap {
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+      background: #efede8;
+    }
+    .p-img-wrap img {
+      width: 100%;
+      height: 270px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.45s ease;
+    }
+    .p-card:hover .p-img-wrap img { transform: scale(1.05); }
+    .zoom-pill {
+      position: absolute;
+      right: 12px;
+      top: 12px;
+      background: rgba(255, 255, 255, 0.9);
+      color: var(--ink);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+    }
+
+    .p-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .p-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .code-tag {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .price-tag {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
     .add-btn {
       width: 100%;
       padding: 11px;
       border-radius: 12px;
-      border: 1px solid var(--gold);
-      background: linear-gradient(135deg, rgba(223, 184, 76, 0.2), rgba(223, 184, 76, 0.06));
-      color: var(--gold-soft);
+      border: 1.5px solid var(--accent);
+      background: transparent;
+      color: var(--accent);
+      font-family: inherit;
+      font-size: 0.96rem;
       font-weight: 700;
       cursor: pointer;
-      transition: all 0.2s ease;
+      transition: all 0.22s ease;
     }
-    .add-btn:hover { background: linear-gradient(135deg, var(--gold-soft), var(--gold)); color: #111; }
+    .add-btn:hover {
+      background: var(--accent);
+      color: #fff;
+    }
 
     /* Cart & Order Section */
     .order-wrap {
-      background: linear-gradient(155deg, rgba(25, 29, 44, 0.92), rgba(12, 15, 24, 0.96));
-      border: 1px solid var(--border);
+      background: var(--surface);
+      border: 1px solid var(--line);
       border-radius: 26px;
-      padding: 30px;
+      padding: 32px;
       display: grid;
       grid-template-columns: 1fr 1.05fr;
-      gap: 28px;
+      gap: 30px;
+      box-shadow: 0 20px 50px rgba(22, 24, 29, 0.05);
     }
 
-    .cart-box {
-      background: rgba(8, 10, 16, 0.72);
-      border: 1px solid rgba(255,255,255,0.1);
+    .cart-panel, .form-panel {
+      background: #fbfaf8;
+      border: 1px solid var(--line);
       border-radius: 18px;
-      padding: 20px;
+      padding: 22px;
     }
+    .form-panel { display: none; }
+    .form-panel.active {
+      display: block;
+      animation: fadeUp 0.3s ease;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
     .cart-item {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
       padding: 12px 0;
-      border-bottom: 1px solid rgba(255,255,255,0.08);
+      border-bottom: 1px solid var(--line);
     }
-    .qty-ctrl { display: flex; align-items: center; gap: 6px; }
+    .qty-ctrl { display: flex; align-items: center; gap: 8px; }
     .qty-ctrl button {
-      width: 28px; height: 28px; border-radius: 8px; border: 1px solid var(--border);
-      background: #1b2030; color: var(--gold-soft); font-weight: 700; cursor: pointer;
-    }
-
-    .create-order-trigger {
-      width: 100%;
-      margin-top: 16px;
-      padding: 14px;
-      border-radius: 14px;
-      border: none;
-      cursor: pointer;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--ink);
       font-weight: 700;
-      font-size: 1.08rem;
-      color: #101116;
-      background: linear-gradient(135deg, var(--gold-soft), var(--gold) 60%, #b3861b);
-      box-shadow: 0 14px 30px rgba(223, 184, 76, 0.25);
+      cursor: pointer;
     }
 
-    .form-panel {
-      background: rgba(8, 10, 16, 0.72);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 22px;
-      display: none;
-    }
-    .form-panel.active { display: block; animation: fadeIn 0.28s ease; }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(8px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    label { display: block; color: var(--gold-soft); font-size: 0.94rem; margin-bottom: 6px; }
+    label { display: block; font-size: 0.94rem; font-weight: 600; color: var(--ink); margin-bottom: 6px; }
     input, select, textarea {
       width: 100%;
       padding: 12px 14px;
       border-radius: 12px;
-      border: 1px solid rgba(255,255,255,0.14);
-      background: #0d1018;
-      color: var(--text);
+      border: 1px solid #d7d3c9;
+      background: #fff;
+      color: var(--ink);
       font-family: inherit;
       margin-bottom: 14px;
+      transition: border-color 0.2s ease;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--accent);
     }
 
     .sum-line { display: flex; justify-content: space-between; margin-bottom: 9px; color: var(--muted); }
     .sum-total {
-      display: flex; justify-content: space-between; font-size: 1.28rem; font-weight: 700;
-      color: var(--gold-soft); border-top: 1px solid rgba(255,255,255,0.12); padding-top: 12px; margin-top: 8px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--accent);
+      border-top: 1px solid var(--line);
+      padding-top: 12px;
+      margin-top: 8px;
+    }
+
+    .delivery-box {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      font-size: 0.92rem;
     }
 
     .status-msg {
@@ -348,36 +415,40 @@
       padding: 12px 14px;
       border-radius: 12px;
       display: none;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
     }
-    .status-msg.ok { display: block; background: rgba(34, 197, 94, 0.16); border: 1px solid rgba(34, 197, 94, 0.45); color: #86efac; }
-    .status-msg.err { display: block; background: rgba(239, 68, 68, 0.16); border: 1px solid rgba(239, 68, 68, 0.45); color: #fca5a5; }
+    .status-msg.ok { display: block; background: #dcfce7; color: #166534; border: 1px solid #86efac; }
+    .status-msg.err { display: block; background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
 
+    /* Footer */
     footer {
       margin-top: 48px;
       text-align: center;
-      padding: 34px 18px 42px;
-      border-top: 1px solid var(--border);
-      background: rgba(8, 9, 14, 0.9);
+      padding: 36px 20px;
+      border-top: 1px solid var(--line);
+      background: var(--surface);
     }
-    .social-links { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+    .social-links { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
     .social-btn {
       text-decoration: none;
-      color: var(--text);
-      background: var(--surface-solid);
-      border: 1px solid var(--border);
-      padding: 10px 20px;
-      border-radius: 12px;
-      font-weight: 700;
+      color: var(--ink);
+      border: 1px solid var(--line);
+      background: var(--bg);
+      padding: 10px 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      transition: all 0.2s ease;
     }
+    .social-btn:hover { border-color: var(--accent); color: var(--accent); }
     .copyright { color: var(--muted); font-size: 0.95rem; }
 
+    /* Lightbox */
     .lightbox {
-      position: fixed; inset: 0; z-index: 100; background: rgba(0,0,0,0.9);
+      position: fixed; inset: 0; z-index: 100; background: rgba(10, 12, 16, 0.86);
       display: none; align-items: center; justify-content: center; padding: 20px;
     }
     .lightbox.open { display: flex; }
-    .lightbox img { max-width: 92vw; max-height: 85vh; border-radius: 16px; border: 1px solid var(--border); }
+    .lightbox img { max-width: 92vw; max-height: 85vh; border-radius: 16px; background: #fff; }
 
     @media (max-width: 900px) {
       .order-wrap { grid-template-columns: 1fr; }
@@ -385,140 +456,145 @@
   </style>
 </head>
 <body>
-  <div class="orb orb-1"></div>
-  <div class="orb orb-2"></div>
 
   <div class="topbar">
-    ✨ শীতের মেগা অফার: মাত্র ৭৫০ টাকা (রেগুলার ১২৫০ টাকা) | সারা দেশে ক্যাশ অন ডেলিভারি ✨
+    শীতের বিশেষ অফার: মাত্র ৭৫০ টাকা (রেগুলার ১২৫০ টাকা) • সারা বাংলাদেশে ক্যাশ অন ডেলিভারি
   </div>
 
   <header>
     <nav class="nav">
       <a href="#" class="brand">
-        <img src="logo.png" alt="বারাকাহ ফার্স লোগো" />
-        <span>বারাকাহ ফার্স</span>
+        <img src="logo.png" alt="Barakah Verse Logo" />
+        <span>Barakah Verse</span>
       </a>
       <div class="nav-actions">
         <button class="cart-btn" onclick="jumpToOrder()">কার্ট <span class="cart-count" id="cartCount">0</span></button>
-        <a href="#order" class="btn-gold">অর্ডার করুন</a>
+        <a href="#order" class="btn-primary">অর্ডার করুন</a>
       </div>
     </nav>
   </header>
 
-  <section class="hero">
-    <div class="hero-box" id="heroTilt">
-      <div class="badge">🌙 বারাকাহ ফার্স • মানসম্মত পণ্যের বিশ্বস্ত ঠিকানা</div>
-      <h1>শীতের আভিজাত্যে <span>প্রিমিয়াম শাল কালেকশন</span></h1>
-      <p>
-        আমাদের প্রতিটি শাল যত্নসহকারে বাছাই করা—যেখানে রয়েছে সফট টাচ, দীর্ঘস্থায়ী বুনন এবং এলিগ্যান্ট ফিনিশ। নিজের জন্য হোক বা প্রিয়জনকে উপহার, প্রতিটি শালই দেবে রাজকীয় লুক।
-      </p>
-      <div class="price-row">
-        <span class="now">৳ 750</span>
-        <span class="was">৳ 1250</span>
-        <span class="save">৫০০ টাকা সাশ্রয়</span>
-      </div>
-      <div>
-        <a href="#collection" class="btn-gold">৫টি শাল দেখুন ও কার্টে যোগ করুন</a>
-      </div>
+  <section class="hero reveal">
+    <span class="eyebrow">Barakah Verse • মানসম্মত পণ্যের বিশ্বস্ত ঠিকানা</span>
+    <h1>শীতের উষ্ণতা ও আভিজাত্যে <span>প্রিমিয়াম শাল কালেকশন</span></h1>
+    <p class="hero-desc">
+      প্রতিদিনের ব্যবহার, অফিস, দাওয়াত কিংবা প্রিয়জনকে উপহার—সব কিছুর জন্য মানানসই আমাদের এই ৫টি বাছাইকৃত শাল। নরম বুনন, ভারসাম্যপূর্ণ ওজন ও মার্জিত ফিনিশিংয়ের কারণে পরার সময় দারুণ আরামদায়ক অনুভূতি দেয়। সীমিত স্টকের জন্য এখনই আপনার পছন্দের কোডটি বেছে নিন।
+    </p>
+    <div class="price-strip">
+      <span class="now-price">৳ 750</span>
+      <span class="old-price">৳ 1250</span>
+      <span class="save-badge">৫০০ টাকা সাশ্রয়</span>
+    </div>
+    <div>
+      <a href="#collection" class="btn-primary">কালেকশন দেখুন ও কার্টে যোগ করুন</a>
     </div>
   </section>
 
-  <section id="quality">
+  <section id="quality" class="reveal">
     <div class="sec-head">
-      <h2>কেন বারাকাহ ফার্স-এর শাল নেবেন?</h2>
-      <p>কোয়ালিটি ও কমফোর্টে কোনো আপস নয়</p>
+      <h2>আমাদের শালের কোয়ালিটি ও বিশেষত্ব</h2>
+      <p>কেন Barakah Verse থেকে নিশ্চিন্তে অর্ডার করবেন</p>
     </div>
     <div class="quality-grid">
-      <div class="q-card tilt-card">
-        <h3>১. প্রিমিয়াম ও সফট ফেব্রিক</h3>
-        <p>ত্বকের জন্য আরামদায়ক, ভারী মনে হয় না অথচ শীতের উষ্ণতা ধরে রাখে দীর্ঘক্ষণ।</p>
+      <div class="q-card">
+        <span class="q-num">০১</span>
+        <h3>সফট ও আরামদায়ক ফেব্রিক</h3>
+        <p>ত্বকের জন্য আরামদায়ক, গায়ে খসখসে লাগে না। হালকা অনুভূতির ভেতরেই শীতের পর্যাপ্ত উষ্ণতা ধরে রাখে।</p>
       </div>
-      <div class="q-card tilt-card">
-        <h3>২. নিখুঁত বুনন ও টাসেল</h3>
-        <p>প্রতিটি ডিজাইনের প্যাটার্ন ও ফ্রিন্জ ফিনিশিং নিখুঁত—সহজে নষ্ট বা ঢিলে হয় না।</p>
+      <div class="q-card">
+        <span class="q-num">০২</span>
+        <h3>নিখুঁত বুনন ও টেকসই ফিনিশিং</h3>
+        <p>প্রতিটি শালের বুনন, পাড় এবং টাসেলের ফিনিশিং যত্নসহকারে তৈরি—দীর্ঘদিন ব্যবহারেও এর সৌন্দর্য অটুট থাকে।</p>
       </div>
-      <div class="q-card tilt-card">
-        <h3>৩. কালার ও কোয়ালিটি গ্যারান্টি</h3>
-        <p>ডেলিভারির আগে প্রতিটি শাল চেক করা হয়; ছবি ও বাস্তবের সামঞ্জস্য বজায় রাখা হয়।</p>
+      <div class="q-card">
+        <span class="q-num">০৩</span>
+        <h3>কোয়ালিটি চেকড ডেলিভারি</h3>
+        <p>প্যাকেজিংয়ের আগে প্রতিটি পিস ভালোভাবে যাচাই করে পাঠানো হয় এবং হাতে পেয়ে দেখে নেওয়ার সুবিধা রয়েছে।</p>
       </div>
-      <div class="q-card tilt-card">
-        <h3>৪. দ্রুত ও নিরাপদ ডেলিভারি</h3>
-        <p>ঢাকায় ২/৩ দিনের ভিতরে এবং ঢাকার বাইরে ২/৫ দিনের ভিতরে ক্যাশ অন ডেলিভারি।</p>
+      <div class="q-card">
+        <span class="q-num">০৪</span>
+        <h3>দ্রুত ক্যাশ অন ডেলিভারি</h3>
+        <p>অর্ডার কনফার্মের পর ঢাকায় ২/৩ দিনের ভিতরে এবং ঢাকার বাইরে ২/৫ দিনের ভিতরে ইনশাআল্লাহ হাতে পেয়ে যাবেন।</p>
       </div>
     </div>
   </section>
 
-  <section id="collection">
+  <section id="collection" class="reveal">
     <div class="sec-head">
-      <h2>আমাদের ৫টি সিগনেচার শাল</h2>
-      <p>পছন্দের শালগুলো Add to Cart করুন, তারপর নিচে ফুল অর্ডার সম্পন্ন করুন</p>
+      <h2>আমাদের কালেকশন</h2>
+      <p>পছন্দের কোডটি Add to Cart করুন। ছবিতে ক্লিক করলে বড় করে দেখতে পারবেন।</p>
     </div>
 
     <div class="grid-5">
-      <article class="p-card tilt-card">
-        <img src="code-101.jpg" alt="Code 101" onclick="openLightbox('code-101.jpg')" />
+      <article class="p-card">
+        <div class="p-img-wrap" onclick="openLightbox('code-101.jpg')">
+          <img src="code-101.jpg" alt="Code : 101" />
+          <span class="zoom-pill">জুম</span>
+        </div>
         <div class="p-body">
-          <div class="p-meta"><span class="code">Code : 101</span><span class="price">৳ 750</span></div>
-          <h3>ক্লাসিক ব্ল্যাক-হোয়াইট শাল</h3>
-          <p>ফ্রিন্জ টাসেলসহ দৃষ্টিনন্দন জিওমেট্রিক প্যাটার্ন।</p>
-          <button class="add-btn" onclick="addToCart('101', 'ক্লাসিক ব্ল্যাক-হোয়াইট শাল')">Add to Cart</button>
+          <div class="p-meta"><span class="code-tag">Code : 101</span><span class="price-tag">৳ 750</span></div>
+          <button class="add-btn" onclick="addToCart('101')">Add to Cart</button>
         </div>
       </article>
 
-      <article class="p-card tilt-card">
-        <img src="code-102.jpg" alt="Code 102" onclick="openLightbox('code-102.jpg')" />
+      <article class="p-card">
+        <div class="p-img-wrap" onclick="openLightbox('code-102.jpg')">
+          <img src="code-102.jpg" alt="Code : 102" />
+          <span class="zoom-pill">জুম</span>
+        </div>
         <div class="p-body">
-          <div class="p-meta"><span class="code">Code : 102</span><span class="price">৳ 750</span></div>
-          <h3>রয়্যাল মেরুন শাল</h3>
-          <p>ট্র্যাডিশনাল মোটিফ ও প্রিমিয়াম লুকের সমন্বয়।</p>
-          <button class="add-btn" onclick="addToCart('102', 'রয়্যাল মেরুন শাল')">Add to Cart</button>
+          <div class="p-meta"><span class="code-tag">Code : 102</span><span class="price-tag">৳ 750</span></div>
+          <button class="add-btn" onclick="addToCart('102')">Add to Cart</button>
         </div>
       </article>
 
-      <article class="p-card tilt-card">
-        <img src="code-104.jpg" alt="Code 104" onclick="openLightbox('code-104.jpg')" />
+      <article class="p-card">
+        <div class="p-img-wrap" onclick="openLightbox('code-104.jpg')">
+          <img src="code-104.jpg" alt="Code : 104" />
+          <span class="zoom-pill">জুম</span>
+        </div>
         <div class="p-body">
-          <div class="p-meta"><span class="code">Code : 104</span><span class="price">৳ 750</span></div>
-          <h3>ডার্ক মিন্ট-ব্ল্যাক শাল</h3>
-          <p>ইউনিক কালার কম্বিনেশন ও আরামদায়ক বুনন।</p>
-          <button class="add-btn" onclick="addToCart('104', 'ডার্ক মিন্ট-ব্ল্যাক শাল')">Add to Cart</button>
+          <div class="p-meta"><span class="code-tag">Code : 104</span><span class="price-tag">৳ 750</span></div>
+          <button class="add-btn" onclick="addToCart('104')">Add to Cart</button>
         </div>
       </article>
 
-      <article class="p-card tilt-card">
-        <img src="code-201.jpg" alt="Code 201" onclick="openLightbox('code-201.jpg')" />
+      <article class="p-card">
+        <div class="p-img-wrap" onclick="openLightbox('code-201.jpg')">
+          <img src="code-201.jpg" alt="Code : 201" />
+          <span class="zoom-pill">জুম</span>
+        </div>
         <div class="p-body">
-          <div class="p-meta"><span class="code">Code : 201</span><span class="price">৳ 750</span></div>
-          <h3>অলিভ গ্রে স্ট্রাইপ শাল</h3>
-          <p>মিনিমাল ও মার্জিত লুক—সব বয়সের জন্য মানানসই।</p>
-          <button class="add-btn" onclick="addToCart('201', 'অলিভ গ্রে স্ট্রাইপ শাল')">Add to Cart</button>
+          <div class="p-meta"><span class="code-tag">Code : 201</span><span class="price-tag">৳ 750</span></div>
+          <button class="add-btn" onclick="addToCart('201')">Add to Cart</button>
         </div>
       </article>
 
-      <article class="p-card tilt-card">
-        <img src="code-204.jpg" alt="Code 204" onclick="openLightbox('code-204.jpg')" />
+      <article class="p-card">
+        <div class="p-img-wrap" onclick="openLightbox('code-204.jpg')">
+          <img src="code-204.jpg" alt="Code : 204" />
+          <span class="zoom-pill">জুম</span>
+        </div>
         <div class="p-body">
-          <div class="p-meta"><span class="code">Code : 204</span><span class="price">৳ 750</span></div>
-          <h3>আইভরি গোল্ড বর্ডার শাল</h3>
-          <p>সফট টাসেল ও এলিগ্যান্ট গোল্ডেন স্ট্রাইপ ডিজাইন।</p>
-          <button class="add-btn" onclick="addToCart('204', 'আইভরি গোল্ড বর্ডার শাল')">Add to Cart</button>
+          <div class="p-meta"><span class="code-tag">Code : 204</span><span class="price-tag">৳ 750</span></div>
+          <button class="add-btn" onclick="addToCart('204')">Add to Cart</button>
         </div>
       </article>
     </div>
   </section>
 
-  <section id="order">
+  <section id="order" class="reveal">
     <div class="sec-head">
-      <h2>কার্ট ও ফুল অর্ডার</h2>
-      <p>কার্ট চেক করে নিচের বাটনে ক্লিক করে অর্ডার ফর্ম পূরণ করুন</p>
+      <h2>কার্ট ও অর্ডার সম্পন্ন করুন</h2>
+      <p>কার্টে শাল যোগ করার পর নিচের “ক্রিয়েট নিউ অর্ডার” বাটনে ক্লিক করুন</p>
     </div>
 
     <div class="order-wrap">
-      <div class="cart-box">
-        <h3 style="color:var(--gold-soft); margin-bottom:10px;">আপনার কার্ট</h3>
+      <div class="cart-panel">
+        <h3 style="margin-bottom:10px;">আপনার কার্ট</h3>
         <div id="cartItems"></div>
 
-        <label for="zone" style="margin-top:14px;">ডেলিভারি এরিয়া</label>
+        <label for="zone" style="margin-top:16px;">ডেলিভারি এরিয়া</label>
         <select id="zone" onchange="renderCart()">
           <option value="dhaka">ঢাকার ভিতরে (৭০ টাকা)</option>
           <option value="sub">সাবএরিয়া (১০০ টাকা)</option>
@@ -527,25 +603,25 @@
 
         <div class="sum-line"><span>সাব-টোটাল</span><strong id="subTotal">৳ 0</strong></div>
         <div class="sum-line"><span>ডেলিভারি চার্জ</span><strong id="deliveryFee">৳ 70</strong></div>
-        <div class="sum-total"><span>সর্বমোট</span><span id="grandTotal">৳ 70</span></div>
+        <div class="sum-total"><span>সর্বমোট</span><span id="grandTotal">৳ 0</span></div>
 
-        <p style="color:var(--muted); font-size:0.9rem; margin-top:12px;">
-          🚚 প্রোডাক্ট অর্ডারের পর থেকে ঢাকায় ২/৩ দিনের ভিতরে এবং ঢাকার বাইরে ২/৫ দিনের ভিতরে হাতে পাবেন ইনশাআল্লাহ।
-        </p>
+        <div class="delivery-box">
+          প্রোডাক্ট অর্ডারের পর থেকে ঢাকায় ২/৩ দিনের ভিতরে এবং ঢাকার বাইরে ২/৫ দিনের ভিতরে হাতে পাবেন ইনশাআল্লাহ।
+        </div>
 
-        <button type="button" class="create-order-trigger" onclick="openOrderForm()">
+        <button type="button" class="btn-primary" style="width:100%; margin-top:16px;" onclick="openOrderForm()">
           ক্রিয়েট নিউ অর্ডার
         </button>
       </div>
 
       <div class="form-panel" id="orderFormPanel">
-        <h3 style="color:var(--gold-soft); margin-bottom:12px;">নতুন অর্ডার ফর্ম (Web3Forms)</h3>
+        <h3 style="margin-bottom:12px;">অর্ডার তথ্য দিন</h3>
         <form id="web3OrderForm" onsubmit="submitWeb3Order(event)">
           <input type="hidden" name="access_key" value="c80a5f30-502a-4137-a479-79b2f178a91c" />
-          <input type="hidden" name="subject" value="নতুন শাল অর্ডার - বারাকাহ ফার্স" />
-          <input type="hidden" name="from_name" value="Barakah Verse Landing Page" />
+          <input type="hidden" name="subject" value="New Shawl Order - Barakah Verse" />
+          <input type="hidden" name="from_name" value="Barakah Verse Website" />
           <input type="hidden" id="orderItemsField" name="order_items" />
-          <input type="hidden" id="orderTotalField" name="order_summary" />
+          <input type="hidden" id="orderSummaryField" name="order_summary" />
 
           <label for="name">আপনার নাম *</label>
           <input id="name" name="name" type="text" required placeholder="যেমন: তানভীর আহমেদ" />
@@ -559,7 +635,7 @@
           <label for="address">সম্পূর্ণ ঠিকানা *</label>
           <textarea id="address" name="address" rows="3" required placeholder="বাড়ি/রোড, থানা, জেলা"></textarea>
 
-          <button type="submit" id="submitBtn" class="btn-gold" style="width:100%;">
+          <button type="submit" id="submitBtn" class="btn-primary" style="width:100%;">
             অর্ডার কনফার্ম করুন
           </button>
           <div id="statusMsg" class="status-msg"></div>
@@ -573,7 +649,7 @@
       <a class="social-btn" href="https://wa.me/8801909303664" target="_blank">WhatsApp</a>
       <a class="social-btn" href="https://m.me/barakahversebd" target="_blank">Messenger</a>
     </div>
-    <div class="copyright">@2027 বারাকাহ ফার্স</div>
+    <div class="copyright">@2027 Barakah Verse</div>
   </footer>
 
   <div class="lightbox" id="lightbox" onclick="this.classList.remove('open')">
@@ -585,10 +661,10 @@
     const CHARGES = { dhaka: 70, sub: 100, outside: 130 };
     const cart = [];
 
-    function addToCart(code, title) {
+    function addToCart(code) {
       const existing = cart.find(i => i.code === code);
       if (existing) existing.qty += 1;
-      else cart.push({ code, title, qty: 1, price: UNIT_PRICE });
+      else cart.push({ code, qty: 1, price: UNIT_PRICE });
       renderCart();
       openOrderForm(false);
     }
@@ -598,8 +674,7 @@
       if (!item) return;
       item.qty += delta;
       if (item.qty <= 0) {
-        const idx = cart.findIndex(i => i.code === code);
-        cart.splice(idx, 1);
+        cart.splice(cart.findIndex(i => i.code === code), 1);
       }
       renderCart();
     }
@@ -610,18 +685,18 @@
       document.getElementById('cartCount').textContent = totalQty;
 
       if (cart.length === 0) {
-        container.innerHTML = '<p style="color:var(--muted); padding:10px 0;">কার্ট খালি আছে। উপরের যেকোনো শাল Add to Cart করুন।</p>';
+        container.innerHTML = '<p style="color:var(--muted); padding:10px 0;">কার্ট খালি আছে। উপরের যেকোনো কোড Add to Cart করুন।</p>';
       } else {
         container.innerHTML = cart.map(item => `
           <div class="cart-item">
             <div>
               <strong>Code : ${item.code}</strong>
-              <div style="font-size:0.88rem; color:var(--muted);">${item.title} — ৳ ${item.price}</div>
+              <div style="font-size:0.88rem; color:var(--muted);">৳ ${item.price} × ${item.qty}</div>
             </div>
             <div class="qty-ctrl">
-              <button onclick="changeQty('${item.code}', -1)">-</button>
+              <button type="button" onclick="changeQty('${item.code}', -1)">-</button>
               <span>${item.qty}</span>
-              <button onclick="changeQty('${item.code}', 1)">+</button>
+              <button type="button" onclick="changeQty('${item.code}', 1)">+</button>
             </div>
           </div>
         `).join('');
@@ -639,7 +714,9 @@
 
     function openOrderForm(scroll = true) {
       document.getElementById('orderFormPanel').classList.add('active');
-      if (scroll) document.getElementById('orderFormPanel').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      if (scroll) {
+        document.getElementById('orderFormPanel').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
     }
 
     function jumpToOrder() {
@@ -669,25 +746,24 @@
       const sub = cart.reduce((s, i) => s + i.qty * i.price, 0);
       const grand = sub + fee;
 
-      const itemsText = cart.map(i => `Code ${i.code} (${i.title}) x ${i.qty} = ৳${i.qty * i.price}`).join(' | ');
-      document.getElementById('orderItemsField').value = itemsText;
-      document.getElementById('orderTotalField').value = `Sub: ৳${sub}, Delivery (${zoneLabel}): ৳${fee}, Total: ৳${grand}`;
+      document.getElementById('orderItemsField').value =
+        cart.map(i => `Code : ${i.code} x ${i.qty} = ৳${i.qty * i.price}`).join(' | ');
+      document.getElementById('orderSummaryField').value =
+        `Sub-total: ৳${sub}, Delivery (${zoneLabel}): ৳${fee}, Grand Total: ৳${grand}`;
 
       btn.disabled = true;
       btn.textContent = 'পাঠানো হচ্ছে...';
 
-      const formData = new FormData(e.target);
-
       try {
         const res = await fetch('https://api.web3forms.com/submit', {
           method: 'POST',
-          body: formData
+          body: new FormData(e.target)
         });
         const data = await res.json();
 
         if (data.success) {
           statusEl.className = 'status-msg ok';
-          statusEl.textContent = 'ধন্যবাদ! আপনার অর্ডারটি সফলভাবে জিমেইলে পাঠানো হয়েছে। আমরা দ্রুত যোগাযোগ করবো।';
+          statusEl.textContent = 'ধন্যবাদ! আপনার অর্ডারটি সফলভাবে জমা হয়েছে। আমরা খুব দ্রুত আপনার সাথে যোগাযোগ করবো।';
           cart.length = 0;
           renderCart();
           e.target.reset();
@@ -703,18 +779,13 @@
       }
     }
 
-    // Subtle 3D Tilt effect
-    document.querySelectorAll('.tilt-card, .hero-box').forEach(card => {
-      card.addEventListener('mousemove', (e) => {
-        const r = card.getBoundingClientRect();
-        const x = (e.clientX - r.left) / r.width - 0.5;
-        const y = (e.clientY - r.top) / r.height - 0.5;
-        card.style.transform = `rotateX(${(-y * 8).toFixed(2)}deg) rotateY(${(x * 8).toFixed(2)}deg)`;
+    // Smooth Scroll Reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
       });
-      card.addEventListener('mouseleave', () => {
-        card.style.transform = 'rotateX(0deg) rotateY(0deg)';
-      });
-    });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
     renderCart();
   </script>
